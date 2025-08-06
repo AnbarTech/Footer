@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Footer Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+    }
+
+    .footer {
+      background-color: #111;
+      padding: 40px 20px;
+    }
+
+    table {
+      width: 100%;
+      color: white;
+    }
+
+    td {
+      vertical-align: top;
+      padding: 20px;
+    }
+
+    .newsletter h3 {
+      margin-bottom: 20px;
+    }
+
+    /* NEW EMAIL INPUT STYLE */
+    .email-wrapper {
+      position: relative;
+      width: 320px;
+      margin-bottom: 10px;
+    }
+
+    .email-input {
+      width: 100%;
+      padding: 12px 100px 12px 15px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 999px;
+      box-sizing: border-box;
+      font-style: italic;
+      background-color: white;
+      color: #333;
+    }
+
+    .email-input::placeholder {
+      font-style: italic;
+    }
+
+    .signup-button {
+      position: absolute;
+      right: 5px;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 8px 15px;
+      font-size: 12px;
+      background-color: #ff0000;
+      color: white;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .signup-button:hover {
+      background-color: #cc0000;
+    }
+
+    .newsletter p {
+      font-size: 12px;
+      color: #ccc;
+    }
+
+    .social-icons a {
+      margin-right: 10px;
+      color: white;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .bcorp-wrapper {
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .bcorp-logo img {
+      height: 100px;
+      margin-right: 15px;
+    }
+
+    .bcorp-text strong {
+      font-size: 16px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .bcorp-text p {
+      margin: 0 0 10px 0;
+      line-height: 1.5;
+    }
+
+    .bcorp-text a {
+      color: #f26522;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact {
+      font-size: 14px;
+    }
+
+    .contact span {
+      color: #f26522;
+    }
+
+    .contact button {
+      margin-top: 10px;
+      background-color: #e14b29;
+      border: none;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .bottom-bar {
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+      border-top: 1px solid #333;
+      padding: 15px 0 5px 0;
+    }
+
+    html, body {
+      overflow-x: hidden;
+    }
+  </style>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="footer">
+  <table>
+    <tr>
+      <!-- Newsletter Column -->
+      <td class="newsletter">
+        <h3>Join 16,000+ people who get our<br> web marketing tips twice a month</h3>
+        <!-- NEW EMAIL FIELD START -->
+        <div class="email-wrapper">
+          <input type="email" placeholder="Email Address" class="email-input" required>
+          <button class="signup-button">Sign me up</button>
+        </div>
+        <!-- NEW EMAIL FIELD END -->
+        <p>By signing up you agree to our <a href="#" style="color:#f26522;">Privacy Policy</a>.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </td>
+
+      <!-- Certified B Corp and Chicago Info -->
+      <td>
+        <div class="bcorp-wrapper">
+          <div class="bcorp-logo">
+            <img src="https://www.nobraineragency.com/wp-content/uploads/2024/01/B-Corp-Logo-White-RGB.png" alt="B Corp Logo">
+          </div>
+          <div class="bcorp-text">
+            <strong>Chicago Community<br> Member</strong>
+            <p>We strive to educate and<br> collaborate with like-minded<br> businesses to make a<br> difference environmentally<br> and socially. Together we can<br> make an impact.</p>
+            <a href="#">Learn About Our BCorp Values</a>
+          </div>
+        </div>
+      </td>
+
+      <!-- Contact Info -->
+      <td class="contact">
+        <h4>Come Say Hello!</h4>
+        <p>4043 N<br> Ravenswood Ave<br> Suite 316<br> Chicago, IL, 60613<br>
+        <span>(773) 348-4581</span></p>
+        <button>Contact <i class="fas fa-paper-plane"></i></button>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div class="bottom-bar">
+  Cookie Consent • <a href="#" style="color:#ccc;">Privacy Policy</a> • <a href="#" style="color:#ccc;">Sitemap</a> • <a href="#" style="color:#ccc;">Support</a> • © 2022 Orbit Media Studios
+</div>
+
+</body>
+</html>
